@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ESP DISC Personality Test</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arimo, Arial, Helvetica, sans-serif;
+        background: #efefef;
+        color: #222;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .page {
+        width: min(1200px, 100% - 2rem);
+        margin: 1rem auto 0;
+      }
+
+      .frame-shell {
+        width: 100%;
+        aspect-ratio: 1366 / 768;
+        border: 0;
+        border-radius: 10px;
+        box-shadow: 0 16px 44px rgba(0, 0, 0, 0.12);
+        background: #fff;
+      }
+
+      .frame-shell iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+        border-radius: inherit;
+      }
+
+      footer {
+        margin-top: auto;
+        text-align: center;
+        font-size: 13px;
+        padding: 1.25rem 1rem 1.5rem;
+        color: #6b6b6b;
+      }
+
+      footer a {
+        color: #6b6b6b;
+      }
+
+      .sep {
+        margin: 0 0.4rem;
+      }
+
+      @media (max-width: 768px) {
+        .page {
+          width: 100%;
+          margin-top: 0;
+        }
+
+        .frame-shell {
+          border-radius: 0;
+          box-shadow: none;
+          min-height: calc(100vh - 82px);
+          aspect-ratio: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page" aria-label="ESP DISC Personality Test">
+      <div class="frame-shell">
+        <iframe
+          title="ESP DISC Personality Test"
+          src="https://espmerchandise.my.canva.site/espdisctest/_assets/remote/embed/codelet/c3q0d3dr5w0prfra/index.html"
+          allow="clipboard-read; clipboard-write"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </main>
+
+    <footer>
+      <a href="https://www.canva.com/policies/website-terms/" target="_blank" rel="noopener noreferrer" aria-label="Terms &amp; Support">Terms &amp; Support</a>
+      <span class="sep">·</span>
+      <a href="https://www.canva.com/policies/privacy-policy/" target="_blank" rel="noopener noreferrer" aria-label="Privacy Policy">Privacy Policy</a>
+      <br />
+      Designed with <strong>Canva</strong>
+    </footer>
+  </body>
+</html>
